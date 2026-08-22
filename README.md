@@ -115,7 +115,3 @@ Rogers, D. & Hahn, M. (2010). Extended-Connectivity Fingerprints. *Journal of Ch
 Bajusz, D., Rácz, A. & Héberger, K. (2015). Why is Tanimoto index an appropriate choice for fingerprint-based similarity calculations? *Journal of Cheminformatics*, 7, 20.
 
 Landrum, G. RDKit: Open-Source Cheminformatics Software.
-
-## License
-
-MIT — see `LICENSE`.
